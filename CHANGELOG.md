@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.9.4
+
+- Updates Undici to 7.30.5 to address security advisories, and refreshes
+  compatible npm and Python dependencies, including cryptography 50.0.2.
+
 ## v0.9.3
 
 - Fixes request-scoped cancellation in Node Broker, Agent, and Fetch/Dispatcher
