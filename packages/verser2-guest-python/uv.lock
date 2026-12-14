@@ -294,7 +294,7 @@ wheels = [
 
 [[package]]
 name = "verser2-guest-python"
-version = "0.9.4"
+version = "0.9.5.dev0"
 source = { editable = "." }
 dependencies = [
     { name = "cryptography" },
